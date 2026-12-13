@@ -30,12 +30,12 @@ A job bigger than one run does in full comes back with the nearest versions that
 
 ## 3. The result
 
-Where the host shows cards, the run has its own card: it follows the run and fills in by itself with the verdict, the figures, the windows tuned and tested, the chart against holding, the report link and the next steps. `show_report_card` is not needed for such a run.
+Where the host shows cards, the run has its own card: it follows the run and fills in by itself with the figures, the windows tuned and tested, the chart against holding, the report link and the next steps. `show_report_card` is not needed for such a run.
 
 Without a card, the result carries the same answer, with `report_url` (it opens without a login and has the window-by-window detail):
 
 - whether the rule held up on the years it never saw;
-- when the result carries figures: the return and Sharpe ratio on those windows against the Sharpe ratio when tuned, and holding the stock over the same stretch, with which did better over those years, the rule or simply holding;
+- when the result carries figures: the return and Sharpe ratio on those windows against the Sharpe ratio when tuned, and holding the stock over the same stretch, side by side;
 - how many windows made money and how many did not trade at all. When most did not trade, the test says little, and longer windows or a rule that trades more often say more. A result that never traded at all says nothing about the rule yet; a plain backtest of the rule comes first;
 - a rule that did not hold up was probably fitted to its own history, which is a useful answer.
 

@@ -43,7 +43,7 @@ A refusal names what to change: a column the strategy does not compute comes bac
 
 ## 3. The result
 
-Where the host shows cards, the run has its own card: it follows the run and fills in by itself with the verdict, the figures, the chart, the report link and the next steps. `show_report_card` is not needed for such a run.
+Where the host shows cards, the run has its own card: it follows the run and fills in by itself with the figures, the chart, the report link and the next steps. `show_report_card` is not needed for such a run.
 
 Without a card, the result carries the same answer:
 
