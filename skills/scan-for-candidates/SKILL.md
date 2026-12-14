@@ -9,7 +9,7 @@ QuanterLab reports how stocks behaved on past market data. A scan's list is not 
 
 ## The connector
 
-This skill works through QuanterLab's connector at `https://quanterlab.com/mcp`. When none of its tools is available in the conversation (no `get_started`, no `search`, no `start_test`), the connector is not connected yet, and there is no QuanterLab result to report. It is connected once: in Claude, from this plugin's page (Connect on the QuanterLab connector, then sign in); in Claude Code, with `/mcp`, then quanterlab.
+This skill works through the QuanterLab connector that comes with this plugin. When none of its tools is available in the conversation (no `get_started`, no `search`, no `start_test`), the connector is not connected yet, and there is no QuanterLab result to report. It is connected once: in Claude, from this plugin's page (Connect on the QuanterLab connector, then sign in); in Claude Code, from its list of MCP servers, then quanterlab.
 
 `get_started` returns an overview of QuanterLab and three setups from its Library to choose from, for a request that names nothing to scan for.
 
