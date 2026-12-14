@@ -1,7 +1,7 @@
 {
   "name": "quanterlab",
   "displayName": "QuanterLab",
-  "version": "1.2.10",
+  "version": "1.2.11",
   "description": "Test trading rules in words, check them on years they never saw, scan an index for candidates, run your saved strategies and follow one as a simulated paper trade, through your QuanterLab account.",
   "author": {
     "name": "QuanterLab",

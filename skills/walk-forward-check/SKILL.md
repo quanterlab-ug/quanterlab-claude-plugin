@@ -30,7 +30,7 @@ A job bigger than one run does in full comes back with the nearest versions that
 
 ## 3. The result
 
-Where the host shows cards, the run has its own card: it follows the run and fills in by itself with the figures, the windows tuned and tested, the chart against holding, the report link and the next steps. `show_report_card` is not needed for such a run.
+Where the host shows cards, the run has its own card: it follows the run and fills in by itself with the figures, the windows tuned and tested, the chart against holding, the report and the next steps. `show_report_card` is not needed for such a run.
 
 Without a card, the result carries the same answer, with `report_url` (it opens without a login and has the window-by-window detail):
 
@@ -39,7 +39,7 @@ Without a card, the result carries the same answer, with `report_url` (it opens 
 - how many windows made money and how many did not trade at all. When most did not trade, the test says little, and longer windows or a rule that trades more often say more. A result that never traded at all says nothing about the rule yet; a plain backtest of the rule comes first;
 - a rule that did not hold up was probably fitted to its own history, which is a useful answer.
 
-`show_report_card` shows a report link that `summarize_workflow` or `save_workflow_result` answers with, or one the user pastes.
+`show_report_card` shows a saved report: the one `summarize_workflow` or `save_workflow_result` answers with, or one the user pastes.
 
 The figures come rounded on purpose, and only the figures the tool returns exist.
 

@@ -43,7 +43,7 @@ A refusal names what to change: a column the strategy does not compute comes bac
 
 ## 3. The result
 
-Where the host shows cards, the run has its own card: it follows the run and fills in by itself with the figures, the chart, the report link and the next steps. `show_report_card` is not needed for such a run.
+Where the host shows cards, the run has its own card: it follows the run and fills in by itself with the figures, the chart, the report and the next steps. `show_report_card` is not needed for such a run.
 
 Without a card, the result carries the same answer:
 
@@ -51,7 +51,7 @@ Without a card, the result carries the same answer:
 - `report_url`, the run written up as a QuanterLab report, which opens without a login;
 - `next_steps`.
 
-`show_report_card` shows a report link that `summarize_workflow` or `save_workflow_result` answers with, or one the user pastes.
+`show_report_card` shows a saved report: the one `summarize_workflow` or `save_workflow_result` answers with, or one the user pastes.
 
 A finished run without `report_url` (its report could not be made) has its answer in `result`: its headline, its figures and its next steps. It has no card.
 

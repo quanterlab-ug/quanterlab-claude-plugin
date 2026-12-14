@@ -22,6 +22,6 @@ This skill works through the QuanterLab connector that comes with this plugin. W
 5. `get_primitives_run_result` adds each result's tiers and any look-ahead warning.
 6. The card offers its next steps as choices the user can tap; without a card, `next_steps` in the result lists them. A lab run's next steps are changes made on the canvas, which `start_primitives_run` cannot pass: `result.lab_url` opens the project, where the user makes the change and saves it, and `start_primitives_run` then runs it again.
 
-`show_report_card` shows a report link that `summarize_workflow` or `save_workflow_result` answers with, or one the user pastes.
+`show_report_card` shows a saved report: the one `summarize_workflow` or `save_workflow_result` answers with, or one the user pastes.
 
 A refused run's message says why it was refused.
